@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-    <h1>Main Branch</h1>
+    <h1>Branch2</h1>
       
     </>
   )
